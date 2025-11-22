@@ -1,0 +1,38 @@
+Task 1
+
+SELECT * from products;
+SELECT name, phone from shippers;
+
+
+Task 2
+
+SELECT AVG(price) as avg_price
+FROM products;
+SELECT MAX(price) as avg_price
+FROM products;
+SELECT MIN(price) as avg_price
+FROM products;
+
+
+Task 3
+
+SELECT category_id, price
+FROM products
+ORDER BY price DESC
+LIMIT 10;
+
+
+Task 4
+
+SELECT COUNT(*) AS counted_products
+FROM products WHERE price BETWEEN 20 AND 100;
+
+
+Task 5
+
+SELECT
+    supplier_id,
+    COUNT(*) as counted_products,
+    AVG(price) as avg_price
+FROM products
+GROUP BY supplier_id;
